@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcos Lino</title>
+  <meta name="description" content="Marcos Lino — Software engineer in Montreal interested in computer science, distributed systems, and machine learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F8FA;
+      --surface: #FFFFFF;
+      --ink: #141923;
+      --muted: #525C6E;
+      --accent: #1D4ED8;
+      --accent-soft: #EFF4FF;
+      --rule: #E2E7F0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 5.5rem 1.5rem 6rem;
+    }
+
+    header {
+      margin-bottom: 3.5rem;
+    }
+
+    h1 {
+      font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(2.25rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 0 0 1rem;
+      color: var(--ink);
+    }
+
+    .lead {
+      font-size: 1.125rem;
+      color: var(--muted);
+      margin: 0 0 1.75rem;
+      max-width: 58ch;
+    }
+
+    .motto {
+      margin: 0;
+      padding: 0.25rem 0 0.25rem 1rem;
+      border-left: 3px solid var(--accent);
+      font-style: italic;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    section {
+      padding-top: 2.5rem;
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    h2 {
+      font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 1rem;
+      max-width: 65ch;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .project-item {
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 0.5rem 1.5rem;
+      align-items: baseline;
+    }
+
+    .project-name {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      justify-self: start;
+    }
+
+    .project-name:hover,
+    .project-name:focus-visible {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .project-desc {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.96rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .links a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .links a:hover,
+    .links a:focus-visible {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px) {
+      main {
+        padding: 3.5rem 1.25rem 4rem;
+      }
+
+      .project-item {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Marcos Lino</h1>
+      <p class="lead">
+        Software engineer at SSENSE in Montreal, originally from Brazil.
+        I build distributed systems and spend my spare time exploring computer science,
+        machine learning, and deep learning.
+      </p>
+      <blockquote class="motto">
+        If you can't play, you can't learn.
+      </blockquote>
+    </header>
+
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>
+        My work sits around backend engineering, data pipelines, and distributed systems—mostly
+        in Python and event-driven architectures like Kafka. Outside of day-to-day engineering,
+        I like studying how systems and models work from first principles, building small tools,
+        and writing notes as I learn.
+      </p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected projects and notes</h2>
+      <ul class="project-list">
+        <li class="project-item">
+          <a class="project-name" href="https://mfilipelino.github.io/kcmppy/">kcmppy</a>
+          <p class="project-desc">Kafka consumer multiprocessing library in Python.</p>
+        </li>
+        <li class="project-item">
+          <a class="project-name" href="https://github.com/mfilipelino/CB-SMoT">CB-SMoT</a>
+          <p class="project-desc">Clustering-based stops and moves of trajectories applied to GPS and public transit data.</p>
+        </li>
+        <li class="project-item">
+          <a class="project-name" href="https://github.com/mfilipelino/readerfriction">readerfriction</a>
+          <p class="project-desc">Tool for measuring navigation and reading friction.</p>
+        </li>
+        <li class="project-item">
+          <a class="project-name" href="https://mfilipelino.github.io/python-notes/">python-notes</a>
+          <p class="project-desc">Personal reference notes on Python.</p>
+        </li>
+        <li class="project-item">
+          <a class="project-name" href="https://github.com/mfilipelino/teachyourselfdl">teachyourselfdl</a>
+          <p class="project-desc">Study notes and experiments while learning deep learning.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="elsewhere-heading">
+      <h2 id="elsewhere-heading">Elsewhere</h2>
+      <ul class="links">
+        <li><a href="https://github.com/mfilipelino">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mfilipelino/">LinkedIn</a></li>
+        <li><a href="mailto:mfilipelino@gmail.com">Email</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Montreal, Canada
+    </footer>
+  </main>
+</body>
+</html>
